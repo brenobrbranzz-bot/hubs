@@ -611,7 +611,7 @@ local function showNotification(message)
  topBar.Parent = nf
  makeCorner(topBar, 4)
 
-    makeLabel(nf, { text="⚙️ BranzZ Freeze Trade", font=Enum.Font.GothamBold, size=13, color=Color3.fromRGB(200,185,240), sz=UDim2.new(1,-16,0,22), pos=UDim2.new(0,8,0,10), z=11, align=Enum.TextXAlignment.Left })
+    makeLabel(nf, { text="⚙️ BranzZ Spawner", font=Enum.Font.GothamBold, size=13, color=Color3.fromRGB(200,185,240), sz=UDim2.new(1,-16,0,22), pos=UDim2.new(0,8,0,10), z=11, align=Enum.TextXAlignment.Left })
     makeLabel(nf, { text=message, size=12, color=Color3.fromRGB(160,145,210), sz=UDim2.new(1,-16,0,28), pos=UDim2.new(0,8,0,36), z=11, align=Enum.TextXAlignment.Left })
 
     TweenService:Create(nf, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Position = UDim2.new(0.5,-160,0,20)}):Play()
@@ -688,7 +688,7 @@ local function showLoading(onDone)
     titleLbl.Size               = UDim2.new(1,0,0,30)
     titleLbl.Position           = UDim2.new(0,0,0,14)
     titleLbl.BackgroundTransparency = 1
-    titleLbl.Text               = "BranzZ Freeze Trade"
+    titleLbl.Text               = "BranzZ Spawner"
     titleLbl.TextColor3         = Color3.fromRGB(255,255,255)
     titleLbl.TextSize           = 18
     titleLbl.Font               = Enum.Font.GothamBold
